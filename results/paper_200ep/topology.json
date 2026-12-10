@@ -1,0 +1,242 @@
+{
+  "nodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "links": [
+    {
+      "u": 0,
+      "v": 1,
+      "capacity_mbps": 100.0,
+      "delay_ms": 4.125
+    },
+    {
+      "u": 0,
+      "v": 2,
+      "capacity_mbps": 100.0,
+      "delay_ms": 5.486
+    },
+    {
+      "u": 0,
+      "v": 3,
+      "capacity_mbps": 100.0,
+      "delay_ms": 4.878
+    },
+    {
+      "u": 0,
+      "v": 4,
+      "capacity_mbps": 100.0,
+      "delay_ms": 2.126
+    },
+    {
+      "u": 0,
+      "v": 5,
+      "capacity_mbps": 100.0,
+      "delay_ms": 2.501
+    },
+    {
+      "u": 0,
+      "v": 6,
+      "capacity_mbps": 100.0,
+      "delay_ms": 5.368
+    },
+    {
+      "u": 0,
+      "v": 7,
+      "capacity_mbps": 100.0,
+      "delay_ms": 1.026
+    },
+    {
+      "u": 0,
+      "v": 17,
+      "capacity_mbps": 100.0,
+      "delay_ms": 5.106
+    },
+    {
+      "u": 1,
+      "v": 3,
+      "capacity_mbps": 100.0,
+      "delay_ms": 4.985
+    },
+    {
+      "u": 1,
+      "v": 5,
+      "capacity_mbps": 100.0,
+      "delay_ms": 3.34
+    },
+    {
+      "u": 1,
+      "v": 7,
+      "capacity_mbps": 100.0,
+      "delay_ms": 2.515
+    },
+    {
+      "u": 1,
+      "v": 8,
+      "capacity_mbps": 100.0,
+      "delay_ms": 2.392
+    },
+    {
+      "u": 1,
+      "v": 9,
+      "capacity_mbps": 100.0,
+      "delay_ms": 2.274
+    },
+    {
+      "u": 1,
+      "v": 15,
+      "capacity_mbps": 100.0,
+      "delay_ms": 3.225
+    },
+    {
+      "u": 2,
+      "v": 10,
+      "capacity_mbps": 100.0,
+      "delay_ms": 3.523
+    },
+    {
+      "u": 2,
+      "v": 12,
+      "capacity_mbps": 100.0,
+      "delay_ms": 3.767
+    },
+    {
+      "u": 2,
+      "v": 14,
+      "capacity_mbps": 100.0,
+      "delay_ms": 5.978
+    },
+    {
+      "u": 3,
+      "v": 4,
+      "capacity_mbps": 100.0,
+      "delay_ms": 4.963
+    },
+    {
+      "u": 3,
+      "v": 6,
+      "capacity_mbps": 100.0,
+      "delay_ms": 4.111
+    },
+    {
+      "u": 3,
+      "v": 8,
+      "capacity_mbps": 100.0,
+      "delay_ms": 5.945
+    },
+    {
+      "u": 3,
+      "v": 9,
+      "capacity_mbps": 100.0,
+      "delay_ms": 2.077
+    },
+    {
+      "u": 3,
+      "v": 11,
+      "capacity_mbps": 100.0,
+      "delay_ms": 1.801
+    },
+    {
+      "u": 3,
+      "v": 13,
+      "capacity_mbps": 100.0,
+      "delay_ms": 4.063
+    },
+    {
+      "u": 3,
+      "v": 14,
+      "capacity_mbps": 100.0,
+      "delay_ms": 1.22
+    },
+    {
+      "u": 5,
+      "v": 11,
+      "capacity_mbps": 100.0,
+      "delay_ms": 1.178
+    },
+    {
+      "u": 5,
+      "v": 12,
+      "capacity_mbps": 100.0,
+      "delay_ms": 3.574
+    },
+    {
+      "u": 5,
+      "v": 13,
+      "capacity_mbps": 100.0,
+      "delay_ms": 3.331
+    },
+    {
+      "u": 5,
+      "v": 15,
+      "capacity_mbps": 100.0,
+      "delay_ms": 5.586
+    },
+    {
+      "u": 5,
+      "v": 18,
+      "capacity_mbps": 100.0,
+      "delay_ms": 4.146
+    },
+    {
+      "u": 5,
+      "v": 19,
+      "capacity_mbps": 100.0,
+      "delay_ms": 3.571
+    },
+    {
+      "u": 6,
+      "v": 17,
+      "capacity_mbps": 100.0,
+      "delay_ms": 3.484
+    },
+    {
+      "u": 6,
+      "v": 18,
+      "capacity_mbps": 100.0,
+      "delay_ms": 2.238
+    },
+    {
+      "u": 8,
+      "v": 10,
+      "capacity_mbps": 100.0,
+      "delay_ms": 1.059
+    },
+    {
+      "u": 10,
+      "v": 16,
+      "capacity_mbps": 100.0,
+      "delay_ms": 1.962
+    },
+    {
+      "u": 11,
+      "v": 19,
+      "capacity_mbps": 100.0,
+      "delay_ms": 4.46
+    },
+    {
+      "u": 15,
+      "v": 16,
+      "capacity_mbps": 100.0,
+      "delay_ms": 2.003
+    }
+  ]
+}

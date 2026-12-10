@@ -1,0 +1,86 @@
+{
+  "EnvConfig": {
+    "n_nodes": 20,
+    "ba_m": 2,
+    "topo_seed": 7,
+    "link_capacity_mbps": 100.0,
+    "link_delay_ms": [
+      1.0,
+      6.0
+    ],
+    "flows_per_episode": 30,
+    "flow_interval_s": 2.0,
+    "flow_demand_mbps": [
+      10.0,
+      30.0
+    ],
+    "flow_ttl": 3,
+    "background_util": [
+      0.05,
+      0.3
+    ],
+    "packets_per_flow": 100,
+    "max_hops": 12,
+    "base_link_loss": 0.002,
+    "queue_scale_ms": 0.8,
+    "overload_delay_ms": 25.0,
+    "n_blackholes": [
+      1,
+      3
+    ],
+    "blackhole_drop_prob": 0.95,
+    "n_dos_victims": [
+      1,
+      2
+    ],
+    "n_dos_attackers": [
+      2,
+      3
+    ],
+    "dos_flood_factor": [
+      1.0,
+      1.6
+    ],
+    "dos_victim_loss": 0.35,
+    "dos_victim_delay_ms": 15.0,
+    "dynamic_shift_every": 10,
+    "ids_mean_benign": 0.1,
+    "ids_mean_compromised": 0.8,
+    "ids_sigma": 0.25,
+    "r_delivery": 10.0,
+    "r_step": 0.2,
+    "r_delay": 0.03,
+    "r_congestion": 2.0,
+    "r_insecure": 2.0,
+    "r_fail": 10.0,
+    "use_security_features": false
+  },
+  "DQNConfig": {
+    "hidden": [
+      128,
+      128
+    ],
+    "gamma": 0.95,
+    "lr": 0.0005,
+    "batch_size": 64,
+    "buffer_size": 50000,
+    "warmup_steps": 500,
+    "train_every": 1,
+    "target_update_every": 200,
+    "grad_clip": 5.0,
+    "eps_start": 1.0,
+    "eps_end": 0.2
+  },
+  "TrainConfig": {
+    "episodes": 1500,
+    "seed": 0,
+    "scenario_mix": {
+      "normal": 0.15,
+      "blackhole": 0.3,
+      "dos": 0.2,
+      "mixed": 0.2,
+      "dynamic": 0.15
+    },
+    "out_dir": "results"
+  }
+}

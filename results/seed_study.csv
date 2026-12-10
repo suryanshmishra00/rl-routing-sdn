@@ -1,0 +1,6 @@
+policy,normal PDR %,attack PDR % (pooled),attack throughput Mbps,attack delay ms
+Shortest Path,99.37,81.77,14.53,15.19
+IDS-aware Shortest Path,99.4,94.85,17.08,13.92
+RL (seed 0),99.34,93.8,17.29,15.48
+RL (seed 1),99.3,93.94,17.36,15.57
+RL (seed 2),99.2,92.99,17.11,16.01

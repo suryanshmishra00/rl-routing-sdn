@@ -1,0 +1,12 @@
+[dqn_200] ep    0/200  eps=1.00  R/flow=-12.23  PDR= 13.2%  avoid=0.80  loss=nan  (0s)
+[dqn_200] ep   20/200  eps=0.85  R/flow= -9.36  PDR= 25.0%  avoid=0.87  loss=3.578  (4s)
+[dqn_200] ep   40/200  eps=0.72  R/flow= -5.05  PDR= 41.3%  avoid=0.89  loss=3.305  (8s)
+[dqn_200] ep   60/200  eps=0.62  R/flow= -3.31  PDR= 48.7%  avoid=0.90  loss=3.808  (12s)
+[dqn_200] ep   80/200  eps=0.52  R/flow= -0.42  PDR= 60.5%  avoid=0.91  loss=3.901  (15s)
+[dqn_200] ep  100/200  eps=0.45  R/flow= -0.65  PDR= 60.7%  avoid=0.91  loss=4.234  (18s)
+[dqn_200] ep  120/200  eps=0.38  R/flow=  1.14  PDR= 67.3%  avoid=0.91  loss=4.747  (21s)
+[dqn_200] ep  140/200  eps=0.32  R/flow=  3.13  PDR= 75.4%  avoid=0.93  loss=4.605  (24s)
+[dqn_200] ep  160/200  eps=0.27  R/flow=  3.88  PDR= 79.0%  avoid=0.94  loss=4.653  (26s)
+[dqn_200] ep  180/200  eps=0.23  R/flow=  3.67  PDR= 78.3%  avoid=0.93  loss=4.707  (28s)
+[dqn_200] ep  199/200  eps=0.20  R/flow=  4.38  PDR= 80.8%  avoid=0.93  loss=4.797  (30s)
+saved model, log, config and topology to results/paper_200ep
